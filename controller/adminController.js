@@ -113,7 +113,7 @@ export const addcart =async(req,res)=>{
         res.status(200).json(result)
     }
     else{
-        res.status(500).json({message:"product not added to cart"})
+        res.status(500).json({message:"product already in cart"})
     }
     
 }
